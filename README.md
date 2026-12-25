@@ -115,7 +115,21 @@ Example JSON body:
 ```
 
 The response includes the final answer, individual agent results, thread ID, mode and number of actual model calls made by the workflow (excluding internal SDK retries). The request limit is 5,000 characters.
+## Application Screenshots
 
+### Homepage
+![Homepage](./images/ph1.png)
+
+### Travel Plan Results
+![Result 1](./images/ph2.png)
+
+![Result 2](./images/ph3.png)
+
+![Result 3](./images/ph4.png)
+
+![Result 4](./images/ph5.png)
+
+![Result 5](./images/ph6.png)
 ## Run tests
 
 ```bash
