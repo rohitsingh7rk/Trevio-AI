@@ -152,10 +152,10 @@ docker run --rm -p 8000:8000 --env-file .env trevio
 
 If no .env is needed, omit the --env-file option. Docker does not include a PostgreSQL server; configure an external database URL if required.
 
-## Limitations and deployment
+## Author
+Rohit kumar
 
-This is a local-development/portfolio application, not a production booking engine. It does not make bookings, authenticate users, authorize access to shared thread IDs, or impose global rate limits. Add authentication, session authorization, quotas, secure secrets management and appropriate data retention before exposing it publicly. In-memory checkpoints are lost on restart. PDF download uses a browser library with a print-to-PDF fallback if the library is unavailable.
+B.Tech,Electrical Engineering
 
-## License
+Delhi Technological University
 
-See LICENSE.
